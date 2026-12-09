@@ -1,20 +1,20 @@
 {
-  "name": "delta_sharing",
-  "package": "delta-sharing",
-  "version": "1.0.0",
-  "title": "مكتبة delta_sharing — مكتبة delta_sharing للغة APL للغة APL",
-  "description": "مكتبة delta_sharing للغة APL. كلمات عربية للغة APL تلف حزمة delta_sharing.",
-  "entry": "delta_sharing_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "delta-sharing"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "delta_sharing"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-delta_sharing"
+ "name": "delta_sharing",
+ "package": "delta-sharing",
+ "version": "1.0.0",
+ "title": "مكتبة delta_sharing للغة APL",
+ "description": "مكتبة delta_sharing للغة APL. كلمات عربية للغة APL تلف حزمة delta_sharing.",
+ "entry": "delta_sharing_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "delta-sharing"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "delta_sharing"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-delta_sharing"
 }
